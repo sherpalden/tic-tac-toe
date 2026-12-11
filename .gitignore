@@ -1,0 +1,7 @@
+# Compiled binaries
+/bin/
+/server
+/client
+
+# Test / scratch output
+*.out
